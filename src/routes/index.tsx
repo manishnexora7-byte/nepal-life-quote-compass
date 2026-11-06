@@ -281,7 +281,7 @@ function PremiumEstimator() {
                 <span className="font-semibold text-primary">{r.label}</span>
                 <span className="font-display text-xl font-bold text-secondary">{r.value}</span>
               </div>
-              <Slider className="mt-4" min={r.min} max={r.max} step={r.step} value={[r.v]} onValueChange={([x]) => r.set(x)} aria-label={r.label} />
+              <Slider className="mt-4" min={r.min} max={r.max} step={r.step} value={[r.v]} onValueChange={([x]) => r.set(x ?? r.v)} aria-label={r.label} />
               <div className="mt-2 flex justify-between text-xs text-muted-foreground"><span>{r.lo}</span><span>{r.hi}</span></div>
             </div>
           ))}
